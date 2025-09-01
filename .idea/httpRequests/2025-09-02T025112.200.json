@@ -1,0 +1,7 @@
+{
+  "id": "0991d9db-9b66-439c-b42e-0acd7fee6ac1",
+  "name": "John Doe with Kafka Test",
+  "email": "kafka_test@example.com",
+  "address": "123 main street22",
+  "dateOfBirth": "1995-09-09"
+}

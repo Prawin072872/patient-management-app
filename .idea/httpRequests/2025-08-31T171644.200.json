@@ -1,0 +1,7 @@
+{
+  "id": "389772eb-b081-4aba-afdd-a990cd9e45ac",
+  "name": "John Doe with billing account",
+  "email": "test_billing_account123456@example.com",
+  "address": "123 main street22",
+  "dateOfBirth": "1995-09-09"
+}
